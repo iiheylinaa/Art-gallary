@@ -1,0 +1,23 @@
+body {
+    background-color: snow;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.btn-class {
+    background-color:aquamarine;
+    color:beige;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    align-item: center;
+}
+h1 {
+    color:rgb(47, 71, 116)
+}
+
+p {
+    color:rgb(123, 155, 214)
+}
